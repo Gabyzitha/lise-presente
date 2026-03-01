@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Comic Neue', sans-serif;
+    color: #2A4393;
+}
+
+/* PAGINA 1 - INDEX*/
+
+.flex-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#conteudo-p1{
+    padding-top: 80px;
+    flex-direction: column;
+}
+
+#titulo-p1{
+    display: flex;
+    align-items: center;
+}
+
+#titulo-p1 h1{
+    font-size: 100px;
+    align-self: center;
+}
+
+#conteudo-p1 p{
+    font-size: 24px;
+    position: relative;
+}
+
+.estrela {
+    width: 64px;
+    height:64px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+#snoopy-img{
+    width: 705px;
+    height: 705px;
+}
+
+a{
+    text-decoration: none;
+    color: #2A4393;
+    font-weight: bold;
+    transition: .2s;
+}
+
+#btn-presente{
+    font-size: 24px;
+    padding: 1em 1em;
+    border-radius: 50px;
+    border: 3px solid #2A4393;
+    display: inline-block;
+    transition: 0.1s;
+    margin-top: -40px;
+}
+
+#btn-presente:hover{
+    background-color: #2A4393;
+}
+
+#btn-presente:hover a{
+    color: white;
+
+}
+
+/* PÁGINA 2 */
+
+.capa{
+    text-align: center;
+    padding-top: 80px;
+}
+
+h1{
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.grande {
+    font-size: 110px;
+}
+
+.pequeno {
+    font-size: 40px;
+    display: inline-block;
+    transform: translateY(-25px);
+
+}
+
+.destaque{
+    font-weight: bold;
+}
+
+.linha-vol{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.linha {
+    width: 450px;
+    height: 3px;
+    background-color: #2A4393;
+}
+
+.vol {
+    font-size: 40px;
+}
+
+.btn-p2{
+    font-size: 20px;
+    padding: 1em 1em;
+    border-radius: 50px;
+    border: 3px solid #2A4393;
+    display: inline-block;
+    transition: 0.1s;
+    margin-top: -40px;
+}
+
+.btn-p2:hover{
+      background-color: #2A4393;
+}
+
+.btn-p2:hover a{
+    color: white;
+}
+
+#voltar{
+    margin-top: 20px;
+}
+
+.conteudo-p3{
+    padding-top: 80px;
+    flex-direction: column;
+
+}
+
+.conteudo-p3 p{
+    font-size: 18px;
+    position: relative;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.conteudo-tutorial{
+        padding-top: 80px;
+    flex-direction: column;
+
+}
+
+.conteudo-tutorial span{
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.recomendacoes{
+    padding-top: 40px;
+    flex-direction: column;
+    width: 800px;
+    height: 200px;
+}
+
+.recomendacoes span{
+    font-size: 18px;
+    text-align: justify;
+    position: relative;
+    font-weight: bold;
+    margin-top: 20px;
+
+}
+
+.meme{
+    width: 150px;
+    height: 150px;
+}
+
+.btn-p3{
+    font-size: 20px;
+    padding: 1em 1em;
+    border-radius: 50px;
+    border: 3px solid #2A4393;
+    display: inline-block;
+    transition: 0.1s;
+    margin-top: 40px;
+}
+
+.btn-p3:hover{
+      background-color: #2A4393;
+}
+
+.btn-p3:hover a{
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+ 
+
+
+
